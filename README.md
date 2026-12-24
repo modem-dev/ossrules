@@ -3,7 +3,7 @@
 Real `AGENTS.md` and `CLAUDE.md` files from open source projects, with analysis
 of what each one does and why it works.
 
-[Browse ossrules.md](https://ossrules.md?utm_source=github&utm_medium=oss&utm_campaign=oss_ossrules&utm_content=readme_browse) · Built by [Modem](https://modem.dev?utm_source=github&utm_medium=oss&utm_campaign=oss_ossrules&utm_content=readme_top)
+[Browse ossrules.md](https://ossrules.md?utm_source=github&utm_medium=oss&utm_campaign=oss_ossrules&utm_content=readme_browse) · Built by [Modem](https://modem.ai?utm_source=github&utm_medium=oss&utm_campaign=oss_ossrules&utm_content=readme_top)
 
 ## Why this exists
 
@@ -83,15 +83,15 @@ to its pinned upstream source. `llms.txt` documents the endpoints and filters.
   redirects, indexing, and sitemap behavior.
 - [Project guidance](AGENTS.md): design intentions and source accuracy requirements.
 
-## Sponsor
+## Made by Modem
 
-Sponsored by [Modem](https://modem.dev?utm_source=github&utm_medium=oss&utm_campaign=oss_ossrules&utm_content=readme_footer).
+ossrules.md is built and maintained by [Modem](https://modem.ai?utm_source=github&utm_medium=oss&utm_campaign=oss_ossrules&utm_content=readme_footer). Modem connects customer conversations to the issues and pull requests that resolve them, so engineers and coding agents know why the work matters.
 
-<a href="https://modem.dev?utm_source=github&utm_medium=oss&utm_campaign=oss_ossrules&utm_content=readme_footer">
+<a href="https://modem.ai?utm_source=github&utm_medium=oss&utm_campaign=oss_ossrules&utm_content=readme_footer">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://modem.dev/images/logo/svg/modem-combined-white.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://modem.dev/images/logo/svg/modem-combined-black.svg">
-    <img src="https://modem.dev/images/logo/svg/modem-combined-black.svg" alt="Modem" width="220">
+    <source media="(prefers-color-scheme: dark)" srcset="https://modem.ai/images/logo/svg/modem-combined-white.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://modem.ai/images/logo/svg/modem-combined-black.svg">
+    <img src="https://modem.ai/images/logo/svg/modem-combined-black.svg" alt="Modem" width="220">
   </picture>
 </a>
 
