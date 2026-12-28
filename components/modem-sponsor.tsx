@@ -7,9 +7,9 @@ export function ModemSponsor({ children }: { children: ReactNode }) {
             <div className="mb-6 flex flex-wrap items-center gap-3">
                 <span className="font-mono text-gray-550 text-xs">Sponsored by</span>
                 <a
-                    href="https://modem.dev?utm_source=referral&utm_medium=referral&utm_campaign=oss_ossrules&utm_content=site_sponsor_logo"
+                    href="https://modem.ai?utm_source=referral&utm_medium=referral&utm_campaign=oss_ossrules&utm_content=site_sponsor_logo"
                     target="_blank"
-                    rel="noopener noreferrer"
+                    rel="noopener"
                 >
                     <Image src="/logos/modem-full-dark.svg" alt="Modem" width={800} height={146} className="h-5 w-auto" />
                 </a>
@@ -20,9 +20,9 @@ export function ModemSponsor({ children }: { children: ReactNode }) {
                     <p className="mt-3 text-gray-550 text-base leading-relaxed">{children}</p>
                 </div>
                 <a
-                    href="https://modem.dev?utm_source=referral&utm_medium=referral&utm_campaign=oss_ossrules&utm_content=site_sponsor_cta"
+                    href="https://modem.ai?utm_source=referral&utm_medium=referral&utm_campaign=oss_ossrules&utm_content=site_sponsor_cta"
                     target="_blank"
-                    rel="noopener noreferrer"
+                    rel="noopener"
                     className="action-link action-primary shrink-0"
                 >
                     See how Modem works <span aria-hidden>↗</span>

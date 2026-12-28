@@ -85,13 +85,13 @@ export default function AboutPage() {
                 >
                     <div>
                         <p className="eyebrow">Built and sponsored by</p>
-                        <a href="https://modem.dev" className="mt-3 inline-flex py-2">
+                        <a href="https://modem.ai" className="mt-3 inline-flex py-2">
                             <Image src="/logos/modem-full-dark.svg" alt="Modem" width={800} height={146} className="h-6 w-auto invert" />
                         </a>
                         <p className="mt-3 max-w-sm text-gray-550 text-sm leading-relaxed">
                             We build tools that help developers give coding agents useful context and work more closely with them.
                         </p>
-                        <a href="https://modem.dev" className="action-link action-primary mt-5">
+                        <a href="https://modem.ai" className="action-link action-primary mt-5">
                             Visit Modem{' '}
                             <span aria-hidden="true" className="ml-1">
                                 ↗

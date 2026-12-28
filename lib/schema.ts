@@ -1,7 +1,10 @@
-import type { CollectionPage, WebPage, WithContext } from 'schema-dts';
+import type { CollectionPage, Organization, WebPage, WebSite, WithContext } from 'schema-dts';
 
 export const SITE_URL = 'https://ossrules.md';
 export const SITE_NAME = 'ossrules.md';
+
+const PUBLISHER: Organization = { '@type': 'Organization', name: 'Modem', url: 'https://modem.ai' };
+const WEBSITE: WebSite = { '@type': 'WebSite', name: SITE_NAME, url: SITE_URL };
 
 export function webPageSchema(page: { title: string; description: string; path: string }): WithContext<WebPage> {
     return {
@@ -10,7 +13,8 @@ export function webPageSchema(page: { title: string; description: string; path: 
         name: page.title,
         description: page.description,
         url: `${SITE_URL}${page.path}`,
-        publisher: { '@type': 'Organization', name: SITE_NAME, url: SITE_URL },
+        isPartOf: WEBSITE,
+        publisher: PUBLISHER,
     };
 }
 
@@ -31,7 +35,8 @@ export function collectionPageSchema(page: {
         name: page.title,
         description: page.description,
         url: `${SITE_URL}${page.path}`,
-        publisher: { '@type': 'Organization', name: SITE_NAME, url: SITE_URL },
+        isPartOf: WEBSITE,
+        publisher: PUBLISHER,
         mainEntity: {
             '@type': 'ItemList',
             numberOfItems: page.items.length,

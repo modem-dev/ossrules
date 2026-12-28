@@ -34,9 +34,9 @@ export function SiteFooter() {
                 <p className="flex items-center gap-2.5 self-end font-mono text-gray-550 text-xs md:self-auto">
                     Built by
                     <a
-                        href="https://modem.dev?utm_source=referral&utm_medium=referral&utm_campaign=oss_ossrules&utm_content=site_footer"
+                        href="https://modem.ai?utm_source=referral&utm_medium=referral&utm_campaign=oss_ossrules&utm_content=site_footer"
                         target="_blank"
-                        rel="noopener noreferrer"
+                        rel="noopener"
                         className="inline-flex min-h-11 items-center opacity-90 transition-opacity hover:opacity-100"
                     >
                         <Image src="/logos/modem-full-dark.svg" alt="Modem" width={800} height={146} className="h-[18px] w-auto" />
